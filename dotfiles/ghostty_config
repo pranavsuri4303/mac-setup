@@ -1,0 +1,8 @@
+# Ghostty — minimal macOS config
+font-size = 13
+macos-titlebar-style = tabs
+macos-option-as-alt = true
+copy-on-select = clipboard
+window-padding-x = 10
+window-padding-y = 8
+confirm-close-surface = false
