@@ -95,6 +95,7 @@ defaults write com.apple.finder NewWindowTarget -string "PfAF"
 defaults write com.apple.finder NewWindowTargetPath -string "file:///System/Library/CoreServices/Finder.app/Contents/Resources/MyLibraries/myDocuments.cannedSearch"
 defaults write com.apple.finder FinderSpawnTab -bool true
 defaults write com.apple.finder ShowRecentTags -bool false
+defaults write com.apple.finder FXPreferredViewStyle -string "Nlsv"
 # Note: iCloud Drive Desktop & Documents sync is intentionally left off (toggle in System Settings if ever wanted).
 killall Finder >/dev/null 2>&1 || true
 
