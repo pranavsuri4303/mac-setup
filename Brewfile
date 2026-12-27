@@ -2,22 +2,23 @@
 cask "1password"
 cask "tailscale-app"
 cask "ghostty"
-cask "github"          # GitHub Desktop
+cask "github"
+cask "raycast"
 
 # Core CLI tools
 brew "git"
 brew "gh"
 brew "1password-cli"
-brew "mise"            # per-repo Node / Python versions
-brew "uv"              # isolated Python venvs
+brew "mise"
+brew "uv"
 brew "ripgrep"
 brew "fd"
 brew "jq"
 
-# Optional — uncomment only what you actually use
-# cask "cursor"
-# cask "visual-studio-code"
+# Optional — uncomment anything you want installed on day 1
 # cask "grok-build-app"
+# cask "grok-build"
+# cask "visual-studio-code"
 # cask "orbstack"
 # cask "orcaslicer"
 # cask "kicad"
