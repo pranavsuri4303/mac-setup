@@ -1,11 +1,14 @@
-# 1Password SSH Bookmarks & private host overrides (ignored if missing)
+# 1Password SSH Bookmarks & local overrides (ignored if missing)
 Include ~/.ssh/1Password/config
 Include ~/.ssh/config.local
 
 Host *
 	IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
-	AddKeysToAgent yes
 
 Host github.com
 	HostName github.com
+	User git
+
+Host gitlab.utwente.nl
+	HostName gitlab.utwente.nl
 	User git
