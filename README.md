@@ -23,12 +23,11 @@ cd ~/mac-setup
 | `dotfiles/ssh_config` | `~/.ssh/config` | Routes SSH through the 1Password SSH Agent; `rocket-server`, `github.com` |
 | `dotfiles/1password_agent.toml` | `~/.config/1Password/ssh/agent.toml` | SSH Agent serves only keys from the `Developer` vault |
 | `dotfiles/ghostty_config` | `~/.config/ghostty/config` | Minimal Ghostty settings |
-| `dotfiles/mise_config.toml` | `~/.config/mise/config.toml` | Default Node LTS and Python 3.13 |
 
 Edit the files in this repo; the symlinks pick up changes immediately.
 
 ## Update
 
 ```sh
-brew bundle && brew upgrade && mise upgrade && rustup update
+brew bundle && brew upgrade
 ```

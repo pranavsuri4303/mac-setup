@@ -1,8 +1,7 @@
 [user]
 	name = Pranav Suri
 	email = pranavsuri@icloud.com
-	# After Phase 2, paste the ssh-github-macbook public key here (one line, starts with "ssh-ed25519"):
-	# signingkey = ssh-ed25519 AAAA...
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC+nX98If0ndAvM+de0VBOlrCd/hTF0EYr/En8KpJqPD
 
 [gpg]
 	format = ssh
@@ -11,8 +10,7 @@
 	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
 
 [commit]
-	# Flip to true right after pasting signingkey above, so commits don't fail before Phase 2.
-	gpgsign = false
+	gpgsign = true
 
 [init]
 	defaultBranch = main
@@ -26,6 +24,8 @@
 [push]
 	autoSetupRemote = true
 
-# Your own repos always go over SSH (via the 1Password SSH Agent), even if cloned by HTTPS.
 [url "git@github.com:pranavsuri4303/"]
 	insteadOf = https://github.com/pranavsuri4303/
+
+[includeIf "gitdir:~/Developer/utwente/"]
+	path = ~/.gitconfig-utwente
